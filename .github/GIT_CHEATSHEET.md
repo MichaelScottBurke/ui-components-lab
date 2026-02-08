@@ -27,7 +27,7 @@ All subsequent changes must go through a Pull Request.
 
 ## Daily Workflow
 
-### 🌅 Morning Routine
+### Morning Routine
 Start each day with a clean slate:
 
 ```bash
@@ -73,7 +73,7 @@ git commit -m "feat(button): add base structure and states"
 - Start with a verb: "Add", "Fix", "Update", "Remove"
 - Examples: "Add hero section", "Fix navbar alignment", "Update button styles"
 
-### 📤 Push to GitHub
+### Push to GitHub
 
 ```bash
 # First time pushing a new branch
@@ -83,7 +83,7 @@ git push -u origin feature/my-task
 git push
 ```
 
-### 🌙 End of Day
+### End of Day
 Save your progress:
 
 ```bash
@@ -92,7 +92,7 @@ git commit -m "WIP: progress on task"
 git push origin feature/my-task
 ```
 
-### 🔄 Keep Your Branch Up to Date
+### Keep Your Branch Up to Date
 Regularly sync with main to avoid conflicts:
 
 ```bash
